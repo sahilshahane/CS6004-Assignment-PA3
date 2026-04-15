@@ -1,0 +1,11 @@
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+Soot started on Wed Apr 01 15:32:46 IST 2026
+O11 = Y[]
+O19 = Y[]
+O20 = Y[]
+O21 = Y[]
+O22 = Y[]
+Soot finished on Wed Apr 01 15:32:47 IST 2026
+Soot has run for 0 min. 0 sec.
